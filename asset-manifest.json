@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/clgerp/static/css/main.d5467e03.css",
+    "main.js": "/clgerp/static/js/main.eb084665.js",
+    "static/js/453.c80e6638.chunk.js": "/clgerp/static/js/453.c80e6638.chunk.js",
+    "index.html": "/clgerp/index.html",
+    "main.d5467e03.css.map": "/clgerp/static/css/main.d5467e03.css.map",
+    "main.eb084665.js.map": "/clgerp/static/js/main.eb084665.js.map",
+    "453.c80e6638.chunk.js.map": "/clgerp/static/js/453.c80e6638.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d5467e03.css",
+    "static/js/main.eb084665.js"
+  ]
+}
